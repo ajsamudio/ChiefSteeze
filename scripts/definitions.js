@@ -12,9 +12,9 @@ var shop = {};
 shop[1] = {
   0: {
     baseSKU: 'AR-FW26-T0',
-    name: 'AWGE RACING TEE F/W 2026',
+    name: 'CHIEFSTEEZE RACING TEE F/W 2026',
     price: 150,
-    description: 'AWGE RACING TEE F/W 2026',
+    description: 'CHIEFSTEEZE RACING TEE F/W 2026',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t0/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t0/back.png'
@@ -24,9 +24,9 @@ shop[1] = {
   },
   1: {
     baseSKU: 'AR-FW26-H0',
-    name: 'AWGE RACING HOODIE F/W 2026',
+    name: 'CHIEFSTEEZE RACING HOODIE F/W 2026',
     price: 250,
-    description: 'AWGE RACING HOODIE F/W 2026',
+    description: 'CHIEFSTEEZE RACING HOODIE F/W 2026',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-h0/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-h0/back.png'
@@ -36,9 +36,9 @@ shop[1] = {
   },
   2: {
     baseSKU: 'AR-FW26-LS2',
-    name: 'AWGE RACING LONGSLEEVE F/W 2026',
+    name: 'CHIEFSTEEZE RACING LONGSLEEVE F/W 2026',
     price: 180,
-    description: 'AWGE RACING LONGSLEEVE F/W 2026',
+    description: 'CHIEFSTEEZE RACING LONGSLEEVE F/W 2026',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-ls2/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-ls2/back.png'
@@ -48,9 +48,9 @@ shop[1] = {
   },
   3: {
     baseSKU: 'AR-FW26-LS1',
-    name: 'AWGE HELMET LONGSLEEVE F/W 2026',
+    name: 'CHIEFSTEEZE HELMET LONGSLEEVE F/W 2026',
     price: 180,
-    description: 'AWGE HELMET LONGSLEEVE F/W 2026',
+    description: 'CHIEFSTEEZE HELMET LONGSLEEVE F/W 2026',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-ls1/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-ls1/back.png'
@@ -60,9 +60,9 @@ shop[1] = {
   },
   4: {
     baseSKU: 'AR-FW26-T1W',
-    name: 'AWGE HELMET TEE F/W 2026 (WHITE)',
+    name: 'CHIEFSTEEZE HELMET TEE F/W 2026 (WHITE)',
     price: 150,
-    description: 'AWGE HELMET TEE F/W 2026 (WHITE)',
+    description: 'CHIEFSTEEZE HELMET TEE F/W 2026 (WHITE)',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t1w/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t1w/back.png'
@@ -72,9 +72,9 @@ shop[1] = {
   },
   5: {
     baseSKU: 'AR-FW26-T1B',
-    name: 'AWGE HELMET TEE F/W 2026 (BLACK)',
+    name: 'CHIEFSTEEZE HELMET TEE F/W 2026 (BLACK)',
     price: 150,
-    description: 'AWGE HELMET TEE F/W 2026 (BLACK)',
+    description: 'CHIEFSTEEZE HELMET TEE F/W 2026 (BLACK)',
     images: [
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t1b/front.png',
       'https://dwvo2npct47gg.cloudfront.net/shop/ar-fw26-t1b/back.png'
@@ -94,7 +94,7 @@ var artists = {
   0: {
     id: 'asap-rocky',
     name: 'A$AP ROCKY',
-    bio: 'A$AP ROCKY IS A RAPPER, RECORD PRODUCER, AND CREATIVE DIRECTOR FROM HARLEM, NEW YORK. FOUNDER OF AWGE.',
+    bio: 'A$AP ROCKY IS A RAPPER, RECORD PRODUCER, AND CREATIVE DIRECTOR FROM HARLEM, NEW YORK. FOUNDER OF CHIEFSTEEZE.',
     image: 'https://dwvo2npct47gg.cloudfront.net/artists/asap-rocky/profile.jpg',
     gif: 'https://dwvo2npct47gg.cloudfront.net/artists/asap-rocky/profile.gif'
   },
@@ -126,20 +126,20 @@ var artists = {
 // ===========================================================
 var videos = {
   0: {
-    title: 'AWGE DVD VOL. 1',
-    description: 'AWGE DVD VOLUME 1',
+    title: 'CHIEFSTEEZE DVD VOL. 1',
+    description: 'CHIEFSTEEZE DVD VOLUME 1',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/dvd1-preview.gif',
     url: 'awgedvd1'
   },
   1: {
-    title: 'AWGE DVD VOL. 2',
-    description: 'AWGE DVD VOLUME 2',
+    title: 'CHIEFSTEEZE DVD VOL. 2',
+    description: 'CHIEFSTEEZE DVD VOLUME 2',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/dvd2-preview.gif',
     url: 'awgedvd2'
   },
   2: {
-    title: 'AWGE DVD VOL. 3',
-    description: 'AWGE DVD VOLUME 3',
+    title: 'CHIEFSTEEZE DVD VOL. 3',
+    description: 'CHIEFSTEEZE DVD VOLUME 3',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/dvd3-preview.gif',
     url: 'awgedvd3'
   }
@@ -154,20 +154,20 @@ var directed = {
     artist: 'A$AP ROCKY',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/babushka-preview.gif',
     link: 'https://www.youtube.com/watch?v=LxBNtFvTgTk',
-    description: 'DIRECTED BY AWGE'
+    description: 'DIRECTED BY CHIEFSTEEZE'
   },
   1: {
     title: 'GUNZ N BUTTER',
     artist: 'PLAYBOI CARTI',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/gnb-preview.gif',
     link: 'https://www.youtube.com/watch?v=xxxxxxxxx',
-    description: 'DIRECTED BY AWGE'
+    description: 'DIRECTED BY CHIEFSTEEZE'
   },
   2: {
     title: 'NEW SLAVES',
     artist: 'A$AP FERG',
     preview: 'https://dwvo2npct47gg.cloudfront.net/gifs/newslaves-preview.gif',
     link: 'https://www.youtube.com/watch?v=xxxxxxxxx',
-    description: 'DIRECTED BY AWGE'
+    description: 'DIRECTED BY CHIEFSTEEZE'
   }
 };

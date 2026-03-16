@@ -300,12 +300,12 @@ function initImageGlitch() {
 // ============================================================
 
 function getCart() {
-  var raw = localStorage.getItem('awge-cart');
+  var raw = localStorage.getItem('chiefsteeze-cart');
   return raw ? JSON.parse(raw) : [];
 }
 
 function saveCart(cart) {
-  localStorage.setItem('awge-cart', JSON.stringify(cart));
+  localStorage.setItem('chiefsteeze-cart', JSON.stringify(cart));
 }
 
 function addToCart(item) {
@@ -387,7 +387,7 @@ function openCheckout() {
   var cart = getCart();
   if (cart.length === 0) return;
   // Redirect to Shopify or show message
-  alert('CHECKOUT COMING SOON — VISIT AWGE.COM/SHOP TO PURCHASE.');
+  alert('CHECKOUT COMING SOON — VISIT CHIEFSTEEZE.COM/SHOP TO PURCHASE.');
 }
 
 // ============================================================
