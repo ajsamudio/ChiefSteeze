@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWGE, a creative agency founded by A$AP Rocky.</title>
+  <meta name="description" content="AWGE is a creative agency founded by A$AP Rocky.">
+  <link rel="icon" href="images/awge-favicon.png" type="image/png">
+
+  <!-- Press Start 2P Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css">
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- CRT Outer Shell -->
+  <div class="awge-tube-shape">
+
+    <!-- Scanline / CRT Overlay (CSS ::before handles this) -->
+    <div class="awge-tube-border"></div>
+
+    <!-- Globe Home Button -->
+    <div class="awge-home" id="awge-home" onclick="newPage('home')" title="Home">
+      <img src="images/globe.svg" alt="Home" class="globe-img">
+    </div>
+
+    <!-- Cart Icon (top right) -->
+    <div class="awge-cart-button" id="cart-button" onclick="openCart()" title="Cart">
+      <div class="cart-pixel-icon">
+        <svg width="40" height="36" viewBox="0 0 40 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="12" y="0" width="4" height="4" fill="white"/>
+          <rect x="24" y="0" width="4" height="4" fill="white"/>
+          <rect x="8"  y="4" width="4" height="4" fill="white"/>
+          <rect x="12" y="4" width="16" height="4" fill="white"/>
+          <rect x="28" y="4" width="4" height="4" fill="white"/>
+          <rect x="4"  y="8" width="4" height="4" fill="white"/>
+          <rect x="8"  y="8" width="24" height="4" fill="white"/>
+          <rect x="32" y="8" width="4" height="4" fill="white"/>
+          <rect x="4"  y="12" width="32" height="4" fill="white"/>
+          <rect x="8"  y="16" width="24" height="4" fill="white"/>
+          <rect x="8"  y="20" width="4" height="4" fill="white"/>
+          <rect x="28" y="20" width="4" height="4" fill="white"/>
+          <rect x="10" y="28" width="6" height="6" fill="white"/>
+          <rect x="26" y="28" width="6" height="6" fill="white"/>
+        </svg>
+      </div>
+      <span class="cart-count" id="cart-count" style="display:none">0</span>
+    </div>
+
+    <!-- Main Content Area -->
+    <div id="awge-content" class="awge-content">
+      <!-- Pages load here dynamically -->
+    </div>
+
+    <!-- AWGE Footer Logo -->
+    <div class="awge-copyright">
+      <p class="awge-copyright-text">AWGE</p>
+    </div>
+
+  </div>
+
+  <!-- Cart Modal -->
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal-modal" id="cart-modal-inner">
+      <p class="modal-close" onclick="closeCart()">X</p>
+      <h2 class="modal-title">CART</h2>
+      <div class="modal-items-container" id="cart-items">
+        <p class="cart-items-text">YOUR CART IS EMPTY...</p>
+      </div>
+      <p class="modal-footer" id="checkout-btn" onclick="openCheckout()">CHECKOUT</p>
+    </div>
+  </div>
+
+  <!-- Notify Modal -->
+  <div class="notify-modal" id="notifyModal" style="display:none">
+    <div class="notify-modal-content">
+      <span class="notify-close" id="notify-close">&times;</span>
+      <p>ENTER YOUR EMAIL TO BE NOTIFIED WHEN THIS PRODUCT IS BACK IN STOCK</p>
+      <form id="backInStockForm" class="submit-notify">
+        <input type="email" id="userEmail" class="notify-email-field" placeholder="E-MAIL" required>
+        <select id="itemSize" class="notify-size-field">
+          <option value="" disabled selected>Select Size</option>
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+          <option value="XXL">XXL</option>
+        </select>
+        <button type="submit" class="notify-me-button">SIGN ME UP</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Screen transition overlay -->
+  <div id="screen-overlay" class="screen-overlay"></div>
+
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <!-- Shopify JS Buy SDK (for real cart integration) -->
+  <script src="https://sdks.shopifycdn.com/js-buy-sdk/v2/latest/index.umd.min.js"></script>
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/86/three.min.js"></script>
+  <!-- Site Data -->
+  <script src="scripts/definitions.js"></script>
+  <!-- Assets + Libs -->
+  <script src="scripts/assets.js"></script>
+  <!-- Main App -->
+  <script src="scripts/main.js"></script>
+
+</body>
+</html>

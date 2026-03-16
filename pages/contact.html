@@ -1,0 +1,56 @@
+<!-- AWGE Contact Page -->
+<div class="contact-content" style="background:#000; display:flex; align-items:center; justify-content:center; height:100%;">
+
+  <div class="contact-container">
+
+    <!-- Title bar -->
+    <div class="contact-navbar">
+      <p class="contact-navbar-text">CONTACT AWGE</p>
+    </div>
+
+    <!-- Form fields -->
+    <form id="contact-form" class="contact-contact">
+
+      <div class="contact-email-container">
+        <div class="contact-contact-label-container">
+          <div class="contact-contact-label">
+            <p class="contact-contact-label-text">EMAIL</p>
+          </div>
+        </div>
+        <div class="contact-contact-input-container">
+          <input id="contact-email" class="contact-contact-input" type="email" placeholder="YOUR@EMAIL.COM" required>
+        </div>
+      </div>
+
+      <div class="contact-subject-container">
+        <div class="contact-contact-label-container">
+          <div class="contact-contact-label">
+            <p class="contact-contact-label-text">SUBJECT</p>
+          </div>
+        </div>
+        <div class="contact-contact-input-container">
+          <input id="contact-subject" class="contact-contact-input" type="text" placeholder="SUBJECT" required>
+        </div>
+      </div>
+
+      <div class="contact-message-container">
+        <div class="contact-contact-label-container">
+          <div class="contact-contact-label">
+            <p class="contact-contact-label-text">MESSAGE</p>
+          </div>
+        </div>
+        <div class="contact-contact-textarea-container" style="width:75%; margin:0 10px;">
+          <textarea id="contact-message" class="contact-contact-textarea" placeholder="YOUR MESSAGE..." required></textarea>
+        </div>
+      </div>
+
+    </form>
+
+    <!-- Footer send button -->
+    <div class="contact-footer">
+      <p class="contact-footer-text" id="contact-submit-text" onclick="document.getElementById('contact-form').dispatchEvent(new Event('submit'))">SEND</p>
+    </div>
+
+  </div>
+
+</div>

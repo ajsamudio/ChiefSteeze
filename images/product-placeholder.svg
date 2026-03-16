@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" fill="#000"/>
+  <!-- T-shirt silhouette -->
+  <path d="
+    M 48 28
+    L 20 52 L 38 60 L 38 128 L 122 128 L 122 60 L 140 52 L 112 28
+    C 108 38 96 46 80 46
+    C 64 46 52 38 48 28 Z
+  " fill="#222" stroke="#444" stroke-width="2"/>
+  <!-- AWGE text placeholder -->
+  <text x="80" y="98" font-family="monospace" font-size="10" fill="#555" text-anchor="middle" font-weight="bold">AWGE</text>
+</svg>
