@@ -1090,10 +1090,18 @@ h1, h2, h3, h4, h5, h6, p { margin: 0; }
    ============================================================ */
 @media screen and (max-width: 480px) and (orientation: portrait),
        screen and (max-height: 480px) and (orientation: landscape) {
-  .awge-tube-border { display: none; }
-  .awge-home { display: none; }
+  .awge-tube-border { border-width: 20px 22px 24px 22px; }
+  .awge-home { top: 28px; left: 28px; }
+  .awge-cart-button { top: 28px; right: 28px; }
+  .globe-img { width: 36px; height: 36px; }
+  .home-container { width: 100%; min-width: 0; height: auto; max-height: none; min-height: 0; }
+  .home-options-container { height: auto; }
+  .home-options-row { flex: none; padding: 12px 0; }
+  .home-navbar-text { font-size: 1.2em; }
+  .home-icon-pixel { font-size: 1.6em; }
+  .home-options-text { font-size: .5em; }
+  .home-options-wrapper { padding: 6px 8px; }
   .shop-container-grid { grid-template-columns: 1fr 1fr; grid-gap: 16px; }
-  .home-container { width: 100%; min-width: 0; }
   .product-container { height: 100%; margin: 0; width: 100%; }
   .contact-container { min-height: 0; min-width: 0; width: 90%; }
   .about-container { width: 90%; }
